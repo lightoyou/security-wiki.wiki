@@ -13,6 +13,8 @@
 # Virtualization-Based Security -VBS
 # HVCI
 # Application Control
+# Device Guard
+https://docs.microsoft.com/fr-fr/sccm/protect/deploy-use/use-device-guard-with-configuration-manager
 # Credential Guard
 # kCFG
 # GDI TypeIsolation
