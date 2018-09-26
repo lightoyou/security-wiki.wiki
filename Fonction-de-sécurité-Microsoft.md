@@ -10,7 +10,7 @@
 # Pool Integrity
 # NX Pool
 
-# VBS
+# Virtualization-Based Security -VBS
 # HVCI
 # Application Control
 # Credential Guard
